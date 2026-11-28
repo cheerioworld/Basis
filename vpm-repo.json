@@ -86,6 +86,15 @@
           "license": "MIT",
           "zipSHA256": "62836c57c59327ea6711c8c69dfcad4dfdd58bfa728e1074e82c630f836def99",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.avionblock.opussharp-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.avionblock.opussharp",
+          "displayName": "avionblock opussharp",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "opus port by AvionBlock https://github.com/AvionBlock/OpusSharp",
+          "license": "MIT",
+          "zipSHA256": "61b7707334b77438f5b51853bf0766c355ff11d09c5086a5647aa086fa0b4e62",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.avionblock.opussharp-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -243,6 +252,23 @@
           },
           "zipSHA256": "ed7aa0247a3f13af921b0e180f88415a21dfbda04179f00fdc1dcea8d94b7382",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.addon.snapcontrols-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.addon.snapcontrols",
+          "displayName": "Basis Snap Controls",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Add-on snap-detent controls for Basis worlds: rotary knobs, levers, switches, and per-detent activation targets driven by snap-point markers.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "ad08dca2076af7f7cdd2172d0fdc0351260ebbdca624ebd7fc049a60b9d89575",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.addon.snapcontrols-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -427,6 +453,26 @@
           },
           "zipSHA256": "1bbf094c395b7975934c880a0e75bd66f02c57b2c9394f5afab4270ccb487c39",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.bundlemanagement-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.bundlemanagement",
+          "displayName": "Basis Bundle Management",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Basis Bundle Management for loading and unloading bundles",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "c2879da93416acac2c61ebb8bdb4b4c83f2e6e1fce908eff6c2544e75cf02f50",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.bundlemanagement-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -602,6 +648,25 @@
           },
           "zipSHA256": "b2c36f27047d94dd1b0f0639ad1254284c792513c40b0330e9b8557ed56a829f",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.common-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.common",
+          "displayName": "Basis Common",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Used by the framework as common useful data types and structs",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.mathematics": "1.3.3"
+          },
+          "vpmDependencies": {
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "616a4107efc71dfa688a413efd3966965e6382e9665735660c6e953d61876911",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.common-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -768,6 +833,24 @@
           },
           "zipSHA256": "45fd3dbeca2875afe8b97cd833107834b9375091f7a9e1a6fc1783deedb543ce",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.eeriemovement-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.eeriemovement",
+          "displayName": "Basis Eerie Movement",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Full-body IK solver for the Basis framework: spine, arms, legs and the anatomical cores behind them. Framework-free by design - the runtime assembly depends only on Unity math/collections, so the solver can be tested and driven without the rest of Basis.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.gizmos": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "c5e26bea3ecf373c22f6cf43b9821335a1cad7fe2a5ff6029ef5bb1bd373cc5d",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.eeriemovement-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -1042,6 +1125,36 @@
           },
           "zipSHA256": "52617a1ed553e505b4b58bbbb967acdf4995bc0a8c861bbd9620a058e5fbcccf",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.eventdriver-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.eventdriver",
+          "displayName": "Basis Event Driver",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "This system drives the entire pipeline of basis events and timings",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.inputsystem": "1.19.0",
+            "com.unity.render-pipelines.core": "17.4.0",
+            "com.unity.render-pipelines.universal": "17.4.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.gizmos": "0.0.1-dev.2026.W48.10",
+            "com.basis.openlipsync": "0.2.0-dev.2026.W48.10",
+            "com.basis.profilerintergration": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.gator-dragon-games.jigglephysics": "16.0.1-dev.2026.W48.10",
+            "com.steam.steamaudio": "0.0.1-dev.2026.W48.10",
+            "com.unity.render-pipelines.universal": "17.5.0-dev.2026.W48.10",
+            "dev.hai-vr.basis.comms": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "0067dc6f38a0baf781b644e8a9570a2b859138b00abae8be4d35e7d86522b75d",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.eventdriver-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -1307,6 +1420,35 @@
           },
           "zipSHA256": "cd7e92ab99b4dc3e29bd25dee03b31ef4511f4befd5ad32826dc6d41166513b8",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.examples-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.examples",
+          "displayName": "Basis Examples",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "examples for the basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.burst": "1.8.29",
+            "com.unity.collections": "2.6.6",
+            "com.unity.inputsystem": "1.19.0",
+            "com.unity.mathematics": "1.3.3",
+            "com.unity.render-pipelines.universal": "17.4.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.gizmos": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.basis.server": "1.0.0-dev.2026.W48.10",
+            "com.unity.render-pipelines.universal": "17.5.0-dev.2026.W48.10"
+          },
+          "zipSHA256": "b013b42f08172b1118a756911831b51e670bf97f22fcecf50f718c8430ee101b",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.examples-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -1608,6 +1750,39 @@
           },
           "zipSHA256": "e11e3948892f90e54139613f893d862e36087da47b9d4df18dd4ea100ebdb709",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.framework.editor-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.framework.editor",
+          "displayName": "Basis Framework Editor",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Editor Folder for basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.mathematics": "1.3.3",
+            "com.unity.burst": "1.8.29",
+            "com.unity.collections": "2.6.6",
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.bundlemanagement": "0.0.1-dev.2026.W48.10",
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.eeriemovement": "0.0.1-dev.2026.W48.10",
+            "com.basis.eventdriver": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.openlipsync": "0.2.0-dev.2026.W48.10",
+            "com.basis.profilerintergration": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.basis.server": "1.0.0-dev.2026.W48.10",
+            "com.gator-dragon-games.jigglephysics": "16.0.1-dev.2026.W48.10",
+            "org.basisvr.newtonsoft.json": "13.0.3-dev.2026.W48.10"
+          },
+          "zipSHA256": "f7f5d0a0039005bb2142c90eaef1853f3b6b1cc4cc073d5c51cac3d584a569d3",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.framework.editor-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -2044,6 +2219,54 @@
           },
           "zipSHA256": "5e9b0c9a1a6641a18d4e1e00bd20e0d4bdf80e30eb882fd2daf825144dafc1a3",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.framework-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.framework",
+          "displayName": "Basis Framework",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.burst": "1.8.29",
+            "com.unity.collections": "2.6.6",
+            "com.unity.inputsystem": "1.19.0",
+            "com.unity.mathematics": "1.3.3",
+            "com.unity.render-pipelines.core": "17.4.0",
+            "com.unity.render-pipelines.universal": "17.4.0",
+            "com.unity.ugui": "2.0.0",
+            "com.unity.xr.management": "4.5.4",
+            "com.unity.test-framework": "1.0.0"
+          },
+          "vpmDependencies": {
+            "com.avionblock.opussharp": "0.0.1-dev.2026.W48.10",
+            "com.basis.bundlemanagement": "0.0.1-dev.2026.W48.10",
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.eeriemovement": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework.editor": "0.0.1-dev.2026.W48.10",
+            "com.basis.gizmos": "0.0.1-dev.2026.W48.10",
+            "com.basis.openlipsync": "0.2.0-dev.2026.W48.10",
+            "com.basis.profilerintergration": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.basis.server": "1.0.0-dev.2026.W48.10",
+            "com.basis.settings": "1.0.0-dev.2026.W48.10",
+            "com.basis.shim": "0.0.1-dev.2026.W48.10",
+            "com.cnlohr.cilbox": "0.1.0-dev.2026.W48.10",
+            "com.cqf.urpvolumetricfog": "0.5.6-dev.2026.W48.10",
+            "com.gator-dragon-games.jigglephysics": "16.0.1-dev.2026.W48.10",
+            "com.steam.steamaudio": "0.0.1-dev.2026.W48.10",
+            "com.unity.render-pipelines.universal": "17.5.0-dev.2026.W48.10",
+            "com.xiph.rnnoise": "0.0.1-dev.2026.W48.10",
+            "dev.hai-vr.basis.comms": "0.0.1-dev.2026.W48.10",
+            "org.basisvr.k4os.compression.lz4": "1.3.8-dev.2026.W48.10",
+            "com.basis.textmeshpro": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "9eda85689a31d5672f18268ce6158fe0df68326c359340565003410fb4a8f6e0",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.framework-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -2219,6 +2442,25 @@
           },
           "zipSHA256": "d6d796bd0ca5ebc223ee56ae5ef2cfbafb8e6340cb79608d56159bc230e4c627",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.gizmos-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.gizmos",
+          "displayName": "Basis Gizmos",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Gizmos for basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "125c8f226e7e1e1be2688ebc6e3552a7e9ce21cb10a2f7d7a4c1cdf2b83d9fe6",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.gizmos-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -2367,6 +2609,22 @@
           },
           "zipSHA256": "4130dae5e5dcd0a5181cf7b12b4329736267dc18fd178e8e7ab353de090f3df3",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.integration.audiolink-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.integration.audiolink",
+          "displayName": "Basis AudioLink Integration",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Basis-side AudioLink integration: CPU-readback reactive components that drive Light intensity/color and renderer materials from AudioLink bands, plus a republisher that keeps AudioLink globals resolving across Desktop/VR mode switches. Compiles only when both com.basis.framework and com.llealloo.audiolink are present. When com.basis.globalillumination is also present, a Reactive GI Emitter component drives a BasisGlobalIlluminationEmitter so AudioLink lights can bounce music-reactive colour through either GI mode.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "vpmDependencies": {
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.llealloo.audiolink": "3.1.2-dev.2026.W48.10"
+          },
+          "zipSHA256": "72df29e5265ffd056edc3c1b70c888ce99900e33b6a4367435fdec7c4595d52b",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.integration.audiolink-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -2614,6 +2872,33 @@
           },
           "zipSHA256": "83c40a0a9dfb0002441031c815057e54b023f4f65cbae96f715437cc9db018f6",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.mediapipe-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.mediapipe",
+          "displayName": "Basis MediaPipe Tracking",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Webcam-driven head/neck/hand/finger/body, eye and face tracking that feeds the avatar as fake VR trackers, finger data, gaze and blendshapes. Backed by the MediaPipe Unity Plugin (homuler). Inert until that plugin is installed.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.collections": "2.6.6",
+            "com.unity.mathematics": "1.3.3"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.eeriemovement": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.basis.settings": "1.0.0-dev.2026.W48.10",
+            "com.github.homuler.mediapipe": "0.16.3-dev.2026.W48.10",
+            "dev.hai-vr.basis.comms": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "5c0bb825b67dceb77c350ce42af3771291c9a90cbb5b86450712d40479c2847f",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.mediapipe-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -2825,6 +3110,29 @@
           },
           "zipSHA256": "e665180efd54a0251f035274a1125ddf7009837ad20373d6ed74ac2ad0b02eab",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.mediaplayer-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.mediaplayer",
+          "displayName": "Basis Media Player",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Permissively-licensed live video for Basis. Decodes RTSP/RTMP/MPEG-TS/fMP4 with the OS hardware codecs (Media Foundation on Windows, MediaCodec on Android) straight into a zero-copy GPU texture \u2014 no transcode server, no UnityEngine.Video.MediaPlayer.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.basis.server": "1.0.0-dev.2026.W48.10"
+          },
+          "zipSHA256": "eaa066e2ae1b701a8454b9947689f6b01ec55ccdd5a72239bcd2a76a90b02525",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.mediaplayer-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -3090,6 +3398,35 @@
           },
           "zipSHA256": "59abdf41fb8f0ec385f14f2f892539b0e9bd72473d6a85697394bf40350d07fa",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.openlipsync-0.2.0-dev.2026.W47.9.zip"
+        },
+        "0.2.0-dev.2026.W48.10": {
+          "name": "com.basis.openlipsync",
+          "version": "0.2.0-dev.2026.W48.10",
+          "displayName": "Basis OpenLipSync",
+          "description": "Neural network-based lip sync using ONNX Runtime TCN model, producing 15 MPEG-4 visemes. Adapted from https://github.com/BasisVR/OpenLipSync",
+          "author": {
+            "name": "Basis"
+          },
+          "repository": {
+            "type": "git",
+            "url": "https://github.com/BasisVR/OpenLipSync"
+          },
+          "keywords": [
+            "lipsync",
+            "viseme",
+            "onnx",
+            "openlipsync"
+          ],
+          "license": "Apache-2.0",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1"
+          },
+          "vpmDependencies": {
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "org.basisvr.newtonsoft.json": "13.0.3-dev.2026.W48.10"
+          },
+          "zipSHA256": "eaf115f43efec3a5400bd60c661a9dc15f42298fc78cda3d60cb08abdcad561c",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.openlipsync-0.2.0-dev.2026.W48.10.zip"
         }
       }
     },
@@ -3301,6 +3638,29 @@
           },
           "zipSHA256": "261f504586f16d9dbc5be21f82c784ad924d81ef0b8f4b40eed083bf87fbd9bd",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.pooltable-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.pooltable",
+          "displayName": "Basis Ported Pooltable",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Allows you to play pool, ported from ",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT AND Unlicense",
+          "dependencies": {
+            "com.unity.inputsystem": "1.19.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.basis.server": "1.0.0-dev.2026.W48.10"
+          },
+          "zipSHA256": "268573ce8beb951d6ad19f5b3f31bdfc68645ace7a8cb7d3d3a302d827131b0d",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.pooltable-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -3476,6 +3836,25 @@
           },
           "zipSHA256": "13998740718d0fe813bf1939c1ecac63ba77d3128edd8f1b346be99dfa56cf79",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.profilerintergration-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.profilerintergration",
+          "displayName": "Basis Profiler intergration",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "intergrates with unitys profiler",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.profiling.core": "1.0.3"
+          },
+          "vpmDependencies": {
+            "com.basis.framework": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "f7acce5a8e6aa917eb0759aa46ecc5a5c7a21f3501da1cda88fd2da9085d619a",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.profilerintergration-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -3696,6 +4075,30 @@
           },
           "zipSHA256": "88c29746f52b816eb336a8fba6c84720423687ec21c421d5f422526741d33846",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.provider.servers-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.provider.servers",
+          "displayName": "Basis Servers Panel",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Optional Servers menu panel for Basis: the server directory, connect, and host UI built on top of the framework's BasisConnectionService. Remove this package to ship a Basis application with no Servers panel; headless --connection= launching keeps working without it.",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.basis.server": "1.0.0-dev.2026.W48.10",
+            "com.basis.settings": "1.0.0-dev.2026.W48.10"
+          },
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.ugui": "2.0.0"
+          },
+          "zipSHA256": "185e120f4dc75ef0046282d21de2f4429fc2f1107f41588edf5a60dce6722984",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.provider.servers-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -3916,6 +4319,30 @@
           },
           "zipSHA256": "3994a06e2b78e1c746df2771854a3f35e7374b8e6d44e71fc7356efe8c714549",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.sdk-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.sdk",
+          "displayName": "Basis SDK",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "SDK for the basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "hideInEditor": false,
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.mathematics": "1.3.2",
+            "com.unity.render-pipelines.core": "17.4.0",
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "org.basisvr.bouncycastle": "2.5.0-dev.2026.W48.10",
+            "org.basisvr.newtonsoft.json": "13.0.3-dev.2026.W48.10"
+          },
+          "zipSHA256": "68d48d645ec10c041729a6d83291f9c0f88b0acfd90518fe625ce29e6cd77073",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.sdk-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -4109,6 +4536,27 @@
           },
           "zipSHA256": "c0113eca48a87cc913863823483d801c46dbd758bc479c3b437740ac246a8e61",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.server-1.0.0-dev.2026.W47.9.zip"
+        },
+        "1.0.0-dev.2026.W48.10": {
+          "name": "com.basis.server",
+          "version": "1.0.0-dev.2026.W48.10",
+          "displayName": "Basis Server",
+          "description": "Core networking default works with litenetlib",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "vpmDependencies": {
+            "org.basisvr.bouncycastle": "2.5.0-dev.2026.W48.10",
+            "org.basisvr.generator.equals": "3.2.0-dev.2026.W48.10",
+            "org.basisvr.newtonsoft.json": "13.0.3-dev.2026.W48.10",
+            "org.basisvr.k4os.compression.lz4": "1.3.8-dev.2026.W48.10",
+            "org.basisvr.base128": "1.2.2-dev.2026.W48.10",
+            "org.basisvr.simplebase": "4.0.2-dev.2026.W48.10"
+          },
+          "zipSHA256": "6afc2b1bd8e3a19027686be827d47dd1374e813447968e53e1ced739e32b65b2",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.server-1.0.0-dev.2026.W48.10.zip"
         }
       }
     },
@@ -4293,6 +4741,26 @@
           },
           "zipSHA256": "3d08cf196e9d8b11d2942b7b4148b82f623f5d42539a73b885c8656ebf96dcb8",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.settings-1.0.0-dev.2026.W47.9.zip"
+        },
+        "1.0.0-dev.2026.W48.10": {
+          "name": "com.basis.settings",
+          "version": "1.0.0-dev.2026.W48.10",
+          "displayName": "Basis Settings",
+          "description": "Simple Settings Manager system",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.ugui": "2.0.0"
+          },
+          "vpmDependencies": {
+            "com.basis.common": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "0ba241eed2cf88962132a81cad321438ea7053f245dd1cfea2dc4029b55d39f2",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.settings-1.0.0-dev.2026.W48.10.zip"
         }
       }
     },
@@ -4558,6 +5026,35 @@
           },
           "zipSHA256": "427943eaa45de90c5654f2f24fe97a2dee801432b7fd6f5eb13664fe8aab8a67",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.shim-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.shim",
+          "displayName": "Basis Shims for CILBOX",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Shims for the basis framework",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "hideInEditor": false,
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.mathematics": "1.3.3"
+          },
+          "vpmDependencies": {
+            "com.basis.eventdriver": "0.0.1-dev.2026.W48.10",
+            "com.basis.examples": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.framework.editor": "0.0.1-dev.2026.W48.10",
+            "com.basis.mediaplayer": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.basis.server": "1.0.0-dev.2026.W48.10",
+            "com.basis.settings": "1.0.0-dev.2026.W48.10",
+            "com.cnlohr.cilbox": "0.1.0-dev.2026.W48.10",
+            "dev.hai-vr.basis.comms": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "7ad753d46d1eae7f0a07c51a56119e16505b5e637fa05114baf1ddacb52ecefb",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.shim-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -4688,6 +5185,20 @@
           "hideInEditor": false,
           "zipSHA256": "598c907bc106a415613bd711503659bef84dfb71f2d03492cfbb6c1c3799cf4b",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.textmeshpro-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.textmeshpro",
+          "displayName": "Basis TextMeshPro Resources",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "TextMeshPro essential resources, shaders, fonts, and default assets. Derived from Unity's TextMeshPro package (com.unity.textmeshpro). Licensed under the Unity Companion License.",
+          "author": {
+            "name": "Unity Technologies",
+            "url": "https://unity.com"
+          },
+          "license": "LicenseRef-UnityCompanionLicense",
+          "hideInEditor": false,
+          "zipSHA256": "2443214a1a223641b55b998306303df2ee5b9593c8fd1d00e8aca975a9f0a534",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.textmeshpro-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -4809,6 +5320,19 @@
           "license": "MIT",
           "zipSHA256": "8e34cc6574a8e8925c5dd5bdff8b2aa229ac3ce6bdd11f177b0971f3a2196f39",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.basis.visualtrackers-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.basis.visualtrackers",
+          "displayName": "Basis Visual Trackers",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Basis Visual Trackers",
+          "author": {
+            "name": "BasisVR",
+            "url": "https://github.com/BasisVR"
+          },
+          "license": "MIT",
+          "zipSHA256": "94bc7eb28fc98ca165ebb9132d3af1a09e58a05c792f3c1aa99f75028ad572ea",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.basis.visualtrackers-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -4921,6 +5445,18 @@
           },
           "zipSHA256": "859c4e9ad727283a33d428702662da245e363383fae365a23b8b375639809fe7",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.cnlohr.cilbox-0.1.0-dev.2026.W47.9.zip"
+        },
+        "0.1.0-dev.2026.W48.10": {
+          "name": "com.cnlohr.cilbox",
+          "version": "0.1.0-dev.2026.W48.10",
+          "displayName": "Cilbox",
+          "description": "Sandbox C# CIL code with an interpreter",
+          "author": {
+            "name": "cnlohr",
+            "url": "https://github.com/cnlohr"
+          },
+          "zipSHA256": "a17276bd479cfb503766571aa58f36be042577c22dba9ee3d311eb7f19aa3111",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.cnlohr.cilbox-0.1.0-dev.2026.W48.10.zip"
         }
       }
     },
@@ -5132,6 +5668,29 @@
           },
           "zipSHA256": "bd2724f40f6213452a74e393040390d541fd4e210db1a2f56467c5d152ab232f",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.cqf.urpvolumetricfog-0.5.6-dev.2026.W47.9.zip"
+        },
+        "0.5.6-dev.2026.W48.10": {
+          "name": "com.cqf.urpvolumetricfog",
+          "version": "0.5.6-dev.2026.W48.10",
+          "displayName": "URP Volumetric Fog",
+          "description": "Volumetric fog integrated into URP's volume system. Supports additional lights, shadows and cookies. Render graph support is available for Unity 6 and above.",
+          "unity": "2022.3",
+          "unityRelease": "18f1",
+          "keywords": [
+            "volumetric",
+            "fog"
+          ],
+          "author": {
+            "name": "Cristian Qiu F\u00e9lez",
+            "email": "cristianqiufelez@gmail.com",
+            "url": "http://cristianqiu.github.io/web"
+          },
+          "license": "MIT",
+          "vpmDependencies": {
+            "com.unity.render-pipelines.universal": "17.5.0-dev.2026.W48.10"
+          },
+          "zipSHA256": "47135f6e322730354e0fc3bb5352ff84af63e8795f4a4de0a12add751e28b7af",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.cqf.urpvolumetricfog-0.5.6-dev.2026.W48.10.zip"
         }
       }
     },
@@ -5253,6 +5812,19 @@
           },
           "zipSHA256": "59fab12a997afba0d8c2768d5ef31966fa8314f6fbf08649c26703f4175f02df",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.gator-dragon-games.jigglephysics-16.0.1-dev.2026.W47.9.zip"
+        },
+        "16.0.1-dev.2026.W48.10": {
+          "name": "com.gator-dragon-games.jigglephysics",
+          "displayName": "Jiggle Physics",
+          "version": "16.0.1-dev.2026.W48.10",
+          "unity": "2022.3",
+          "description": "A jobs-based relativistic squash-and-stretch jiggle physics solution for transforms in Unity.",
+          "dependencies": {
+            "com.unity.mathematics": "1.0.0",
+            "com.unity.collections": "2.0.0"
+          },
+          "zipSHA256": "6d67f7afc5bc27d588e0cddefa7370e862988d114449428ff8625e9a918a9765",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.gator-dragon-games.jigglephysics-16.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -5536,6 +6108,37 @@
           "licenseUrl": "https://github.com/homuler/MediaPipeUnityPlugin/blob/master/LICENSE",
           "zipSHA256": "0b4566e9c0a75cc572d1114445f02c58da7444c67c0b1c7fcb6a70cfb143bdea",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.github.homuler.mediapipe-0.16.3-dev.2026.W47.9.zip"
+        },
+        "0.16.3-dev.2026.W48.10": {
+          "name": "com.github.homuler.mediapipe",
+          "version": "0.16.3-dev.2026.W48.10",
+          "displayName": "MediaPipe Unity Plugin",
+          "description": "A Unity Plugin to run MediaPipe CalculatorGraph",
+          "unity": "2022.3",
+          "author": {
+            "name": "homuler"
+          },
+          "changelogUrl": "https://github.com/homuler/MediaPipeUnityPlugin/blob/master/CHANGELOG.md",
+          "documentationUrl": "https://github.com/homuler/MediaPipeUnityPlugin/wiki",
+          "keywords": [
+            "mediapipe",
+            "MediaPipe"
+          ],
+          "scripts": {
+            "setupSampleDir": "rm -rf $(npm prefix)/Samples~ && mkdir -p $(npm prefix)/Samples~",
+            "copySolutionSamples": "cp -r $(npm prefix)/../../Assets/MediaPipeUnity/Samples $(npm prefix)/Samples~/Solutions",
+            "copyTutorial": "cp -r $(npm prefix)/../../Assets/MediaPipeUnity/Tutorial $(npm prefix)/Samples~/Tutorial",
+            "prepack": "npm run setupSampleDir && npm run copySolutionSamples && npm run copyTutorial",
+            "postpack": "rm -rf $(npm prefix)/Samples~"
+          },
+          "dependencies": {
+            "com.unity.ugui": "1.0.0",
+            "com.unity.test-framework": "1.0.0"
+          },
+          "license": "MIT",
+          "licenseUrl": "https://github.com/homuler/MediaPipeUnityPlugin/blob/master/LICENSE",
+          "zipSHA256": "607be90d174a358ebca87582c4a44861d9e82e3e115898803d26311d39aad558",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.github.homuler.mediapipe-0.16.3-dev.2026.W48.10.zip"
         }
       }
     },
@@ -5720,6 +6323,26 @@
           "license": "MIT",
           "zipSHA256": "a25da60c49bdb4adf05d128b9fa44c900c19f0c5155e9be8e92c1f15b029daf5",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.llealloo.audiolink-3.1.2-dev.2026.W47.9.zip"
+        },
+        "3.1.2-dev.2026.W48.10": {
+          "name": "com.llealloo.audiolink",
+          "displayName": "AudioLink",
+          "version": "3.1.2-dev.2026.W48.10",
+          "author": {
+            "name": "Leah Elizabeth",
+            "email": "hello@audiolink.dev",
+            "url": "https://audiolink.dev/"
+          },
+          "unity": "2022.3",
+          "description": "Audio reactive prefabs for VRChat",
+          "gitDependencies": {},
+          "legacyFolders": {
+            "Assets\\AudioLink": ""
+          },
+          "legacyFiles": {},
+          "license": "MIT",
+          "zipSHA256": "fc6caaa1499f2c093e8fdb3b1fe6cf6d4baea310b7ac11fda1bc25880e120669",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.llealloo.audiolink-3.1.2-dev.2026.W48.10.zip"
         }
       }
     },
@@ -5814,6 +6437,16 @@
           "license": "Apache-2.0",
           "zipSHA256": "f43ff4d0c821a502beb1ee67f1c9ca9c6434b666453a15e7ddc73ee51d7224b1",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.steam.steamaudio-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.steam.steamaudio",
+          "displayName": "Steam Audio",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "Steam Audio made by valve",
+          "hideInEditor": false,
+          "license": "Apache-2.0",
+          "zipSHA256": "cf51408660c484b895db2b3b1d48666d061128c3813cf0ff91c5dbe6d48e26f1",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.steam.steamaudio-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -5935,6 +6568,19 @@
           },
           "zipSHA256": "88f87eece372751aeb973f4f017da4538f5538bd806d5e17f046aeb4fbdba78b",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.steam.steamvr-0.0.2-dev.2026.W47.9.zip"
+        },
+        "0.0.2-dev.2026.W48.10": {
+          "name": "com.steam.steamvr",
+          "displayName": "SteamVR",
+          "version": "0.0.2-dev.2026.W48.10",
+          "description": "SteamVR made by valve, trimmed for Basis (no Behaviour/Poser wrappers).",
+          "hideInEditor": false,
+          "license": "BSD-3-Clause",
+          "vpmDependencies": {
+            "com.valvesoftware.unity.openvr": "1.2.4-dev.2026.W48.10"
+          },
+          "zipSHA256": "64b99fa16e959e15fbf505231e6292c92458c5da4281b1d3008c714d4c3fa5c3",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.steam.steamvr-0.0.2-dev.2026.W48.10.zip"
         }
       }
     },
@@ -6326,6 +6972,49 @@
           ],
           "zipSHA256": "0cb5436b6688a91e90506175304b4b37f7030c9f957cb4aa9bb8d0f8eedb1e59",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.unity.render-pipelines.universal-17.5.0-dev.2026.W47.9.zip"
+        },
+        "17.5.0-dev.2026.W48.10": {
+          "name": "com.unity.render-pipelines.universal",
+          "description": "The Universal Render Pipeline (URP) is a prebuilt Scriptable Render Pipeline, made by Unity. URP provides artist-friendly workflows that let you quickly and easily create optimized graphics across a range of platforms, from mobile to high-end consoles and PCs.",
+          "version": "17.5.0-dev.2026.W48.10",
+          "unity": "6000.5",
+          "displayName": "Universal Render Pipeline",
+          "dependencies": {
+            "com.unity.render-pipelines.core": "17.5.0",
+            "com.unity.shadergraph": "17.5.0",
+            "com.unity.render-pipelines.universal-config": "17.5.0"
+          },
+          "keywords": [
+            "graphics",
+            "performance",
+            "rendering",
+            "mobile",
+            "render",
+            "pipeline"
+          ],
+          "samples": [
+            {
+              "displayName": "URP Package Samples",
+              "description": "Collection of scenes showcasing different features of the Universal Render Pipeline.\n \nTo setup the project to use the samples, the URP Package Samples/SharedAssets/Settings/PackageSamplesURPAsset.asset has to be assigned in the Project Settings/Graphics/Set Default Render Pipeline Asset/Default Render pipeline and/or in the Project Settings/Quality/Rendering/Render Pipeline Asset.",
+              "path": "Samples~/URPPackageSamples"
+            },
+            {
+              "displayName": "URP RenderGraph Samples",
+              "description": "Collection of scripts with some examples of RenderGraph and how it is used within the Universal Render Pipeline.",
+              "path": "Samples~/URPRenderGraphSamples"
+            },
+            {
+              "displayName": "Renderer Shader User Value Samples",
+              "description": "Adds a set of examples using Renderer Shader User Value feature.",
+              "path": "Samples~/RendererShaderUserValueSamples",
+              "dependencies": [
+                "com.unity.render-pipelines.core/Samples~/Common",
+                "com.unity.render-pipelines.core/Samples~/RendererShaderUserValue_Common"
+              ]
+            }
+          ],
+          "zipSHA256": "1878cdeac797bbef481d29891c3ca663600dec8134e99fee0b72bcc4d6fdcff5",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.unity.render-pipelines.universal-17.5.0-dev.2026.W48.10.zip"
         }
       }
     },
@@ -6609,6 +7298,37 @@
           "license": "BSD-3-Clause",
           "zipSHA256": "7fbdc3cfa2346bf4d550087cf47e4d9522397c72fd34296194bce1d14796fd76",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.valvesoftware.unity.openvr-1.2.4-dev.2026.W47.9.zip"
+        },
+        "1.2.4-dev.2026.W48.10": {
+          "name": "com.valvesoftware.unity.openvr",
+          "displayName": "OpenVR XR Plugin",
+          "version": "1.2.4-dev.2026.W48.10",
+          "unity": "2019.4",
+          "description": "Provides rendering support for OpenVR devices in Unity XR. For input please see: https://github.com/ValveSoftware/steamvr_unity_plugin",
+          "keywords": [
+            "openvr",
+            "xr",
+            "virtual",
+            "reality",
+            "xreditorsubsystem",
+            "xrsdk",
+            "steamvr",
+            "vr",
+            "unity",
+            "sdk",
+            "valve"
+          ],
+          "dependencies": {
+            "com.unity.xr.management": "3.2.13",
+            "com.unity.ugui": "1.0.0",
+            "com.unity.xr.legacyinputhelpers": "2.1.4"
+          },
+          "author": "Valve Corporation",
+          "hideInEditor": false,
+          "homepage": "https://github.com/ValveSoftware/unity-xr-plugin",
+          "license": "BSD-3-Clause",
+          "zipSHA256": "85d24ff543e38f063ccb23a986d6b41606cb221489d08a3b6cd92accde09743a",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.valvesoftware.unity.openvr-1.2.4-dev.2026.W48.10.zip"
         }
       }
     },
@@ -6694,6 +7414,15 @@
           "license": "MIT AND BSD-3-Clause",
           "zipSHA256": "83d77562f69c27acce762f2616cc966a099ac723f4beba1cdf15c29d53836d4d",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/com.xiph.rnnoise-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "com.xiph.rnnoise",
+          "displayName": "RNNoise",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "RNNoise.Net https://github.com/Yellow-Dog-Man/RNNoise.Net and https://github.com/xiph/rnnoise",
+          "license": "MIT AND BSD-3-Clause",
+          "zipSHA256": "cdb04978cc5004439d60efbee9e5001f8540eef13ea4afd0da04c0a7b27e2209",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/com.xiph.rnnoise-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -6932,6 +7661,32 @@
           "documentationUrl": "https://docs.hai-vr.dev/docs/basis",
           "changelogUrl": "https://docs.hai-vr.dev/docs/basis/changelogs",
           "zipSHA256": "bf938e5ebac4e5c575bdd6513bb73f0c28c45a78305fd6f3eb6708ecc459b01e"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "dev.hai-vr.basis.comms",
+          "displayName": "HVR Basis Comms",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "HVR Basis Comms",
+          "author": {
+            "name": "Ha\u00ef~"
+          },
+          "license": "MIT",
+          "dependencies": {
+            "com.unity.addressables": "2.9.1",
+            "com.unity.mathematics": "1.3.3"
+          },
+          "vpmDependencies": {
+            "com.basis.framework": "0.0.1-dev.2026.W48.10",
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10",
+            "com.basis.server": "1.0.0-dev.2026.W48.10",
+            "com.basis.shim": "0.0.1-dev.2026.W48.10",
+            "com.cnlohr.cilbox": "0.1.0-dev.2026.W48.10",
+            "nuget.meamod.dns": "1.0.71-dev.2026.W48.10"
+          },
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/dev.hai-vr.basis.comms-0.0.1-dev.2026.W48.10.zip",
+          "documentationUrl": "https://docs.hai-vr.dev/docs/basis",
+          "changelogUrl": "https://docs.hai-vr.dev/docs/basis/changelogs",
+          "zipSHA256": "dcefd239eb21ed0eca74ce91df93b0a059a6c65e2046c9ee0275836b0551dbb5"
         }
       }
     },
@@ -7044,6 +7799,18 @@
           },
           "zipSHA256": "3175e548c670a76ada8be4e26c7ade43ac15ef0f23073e4ed7711a08fff9d3a4",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/dev.hai-vr.basis.ndmf-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "dev.hai-vr.basis.ndmf",
+          "displayName": "HVR Basis NDMF Hook",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "HVR Basis NDMF Hook",
+          "license": "MIT",
+          "vpmDependencies": {
+            "com.basis.sdk": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "17fd9086b3bdca01f5a3a699d47a16fea9fde8acd92fa5fcfc64a07ca1272761",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/dev.hai-vr.basis.ndmf-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -7147,6 +7914,17 @@
           },
           "zipSHA256": "95bf5ed44bfb77e0abb37e920e68d6864baf254fc384d08ea1de392d138d5c9e",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/dev.hai-vr.hvr.license-review-0.0.1-dev.2026.W47.9.zip"
+        },
+        "0.0.1-dev.2026.W48.10": {
+          "name": "dev.hai-vr.hvr.license-review",
+          "displayName": "HVR License Review",
+          "version": "0.0.1-dev.2026.W48.10",
+          "description": "HVR License Review",
+          "vpmDependencies": {
+            "com.basis.framework": "0.0.1-dev.2026.W48.10"
+          },
+          "zipSHA256": "5f106823f40ed281571115fa6a8bcf729eb53ae4528b95b9ea3929491e4d653c",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/dev.hai-vr.hvr.license-review-0.0.1-dev.2026.W48.10.zip"
         }
       }
     },
@@ -7250,6 +8028,17 @@
           "licensesUrl": "https://github.com/meamod/MeaMod.DNS/blob/0579a168db101a253d0e009324557964696727f3/LICENSE",
           "zipSHA256": "a7b11bc296139953fcc83f532f82e51866df4193c1fa3f573093350843213c48",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/nuget.meamod.dns-1.0.71-dev.2026.W47.9.zip"
+        },
+        "1.0.71-dev.2026.W48.10": {
+          "name": "nuget.meamod.dns",
+          "displayName": "MeaMod.DNS",
+          "version": "1.0.71-dev.2026.W48.10",
+          "description": "",
+          "author": "James Weston",
+          "license": "MIT",
+          "licensesUrl": "https://github.com/meamod/MeaMod.DNS/blob/0579a168db101a253d0e009324557964696727f3/LICENSE",
+          "zipSHA256": "9bcfb36ae28f94a4aa9e7c8a006b9334fdf81ba0d70b87ae3efe5aa2554add2b",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/nuget.meamod.dns-1.0.71-dev.2026.W48.10.zip"
         }
       }
     },
@@ -7380,6 +8169,20 @@
           "license": "MIT",
           "zipSHA256": "606b5eadedd4a5a4878f5506161fa2320cb486c74d7f1ebf4a19dfa90aaddf0e",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/org.basisvr.base128-1.2.2-dev.2026.W47.9.zip"
+        },
+        "1.2.2-dev.2026.W48.10": {
+          "name": "org.basisvr.base128",
+          "version": "1.2.2-dev.2026.W48.10",
+          "displayName": "Base128",
+          "description": "binary serializing and deserializing integer types as variable length integers.",
+          "documentationUrl": "https://github.com/Wojmik/Base128",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "fef9200e1cb2b64a440e9ca94c3a50199e89df5320533473ae82402d4dc5497d",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/org.basisvr.base128-1.2.2-dev.2026.W48.10.zip"
         }
       }
     },
@@ -7510,6 +8313,20 @@
           "license": "MIT",
           "zipSHA256": "b8546acee9bc58eab74cbc61f78c39ba0c10438bb53dbfb48f75f70ebf09c32d",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/org.basisvr.bouncycastle-2.5.0-dev.2026.W47.9.zip"
+        },
+        "2.5.0-dev.2026.W48.10": {
+          "name": "org.basisvr.bouncycastle",
+          "version": "2.5.0-dev.2026.W48.10",
+          "displayName": "BouncyCastle.Cryptography",
+          "description": "The Bouncy Castle Cryptography library",
+          "documentationUrl": "https://github.com/bcgit/bc-csharp",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "be97ec65617a2440cce225abad40323c2b0f81e328aee4f637b842d0f32f24cf",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/org.basisvr.bouncycastle-2.5.0-dev.2026.W48.10.zip"
         }
       }
     },
@@ -7640,6 +8457,20 @@
           "license": "MIT",
           "zipSHA256": "ac8c5daec18ab33fd584f4abf5e3ded2c3acc8ee7c280f70c948cbc968f52138",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/org.basisvr.generator.equals-3.2.0-dev.2026.W47.9.zip"
+        },
+        "3.2.0-dev.2026.W48.10": {
+          "name": "org.basisvr.generator.equals",
+          "version": "3.2.0-dev.2026.W48.10",
+          "displayName": "Generator.Equals",
+          "description": "A source code generator for automatically implementing IEquatable<T> using only attributes.",
+          "documentationUrl": "https://github.com/diegofrata/Generator.Equals",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "225d3ff5eeebfc6664aca649b22cf142fe91c02ff154e14cd1e836e78085e6e0",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/org.basisvr.generator.equals-3.2.0-dev.2026.W48.10.zip"
         }
       }
     },
@@ -7770,6 +8601,20 @@
           "license": "MIT",
           "zipSHA256": "372cd3eef9d2b01774228c5cd3df5a88647227bb795a0daab4320af215c91a98",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/org.basisvr.k4os.compression.lz4-1.3.8-dev.2026.W47.9.zip"
+        },
+        "1.3.8-dev.2026.W48.10": {
+          "name": "org.basisvr.k4os.compression.lz4",
+          "version": "1.3.8-dev.2026.W48.10",
+          "displayName": "K4os.Compression.LZ4",
+          "description": "Port of LZ4 compression algorithm for .NET. Used by Basis server-side avatar bundle compression.",
+          "documentationUrl": "https://github.com/MiloszKrajewski/K4os.Compression.LZ4",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "ff7047cfdb2aa6a87a55f8f2f4bac178fa9abcc02b945e64da7695c9d1b47fe6",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/org.basisvr.k4os.compression.lz4-1.3.8-dev.2026.W48.10.zip"
         }
       }
     },
@@ -7900,6 +8745,20 @@
           "license": "MIT",
           "zipSHA256": "bd4e5ac0d2eb1e09536679f18e315b35340aca9cb8133b07999556fd1eca7cc7",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/org.basisvr.newtonsoft.json-13.0.3-dev.2026.W47.9.zip"
+        },
+        "13.0.3-dev.2026.W48.10": {
+          "name": "org.basisvr.newtonsoft.json",
+          "version": "13.0.3-dev.2026.W48.10",
+          "displayName": "Newtonsoft.Json",
+          "description": "High-performance JSON framework",
+          "documentationUrl": "https://github.com/JamesNK/Newtonsoft.Json",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "ceaf08981018ef25b46512602366bf93e06c0668e2598703ede2e57e2e854e8b",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/org.basisvr.newtonsoft.json-13.0.3-dev.2026.W48.10.zip"
         }
       }
     },
@@ -8030,6 +8889,20 @@
           "license": "MIT",
           "zipSHA256": "c43fc83affc85f3634e809df96b6d142e9ef7a958cd814901cc0a65b39f1fcfa",
           "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W47.9/org.basisvr.simplebase-4.0.2-dev.2026.W47.9.zip"
+        },
+        "4.0.2-dev.2026.W48.10": {
+          "name": "org.basisvr.simplebase",
+          "version": "4.0.2-dev.2026.W48.10",
+          "displayName": "SimpleBase",
+          "description": "Base16, Base32, Base58, Base85 encoding/decoding library",
+          "documentationUrl": "https://github.com/ssg/SimpleBase",
+          "publishConfig": {
+            "registry": "https://npm.pkg.github.com/@BasisVR"
+          },
+          "repository": "https://github.com/BasisVR/UpmBuilds",
+          "license": "MIT",
+          "zipSHA256": "d4b2bf210dacee9b93726fdc96d3e51d7d9f71b00059b6fc8f8fdf3fcc63d49b",
+          "url": "https://github.com/cheerioworld/Basis/releases/download/vpm-2026-W48.10/org.basisvr.simplebase-4.0.2-dev.2026.W48.10.zip"
         }
       }
     }
